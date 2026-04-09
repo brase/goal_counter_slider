@@ -1,0 +1,8 @@
+build/*
+!build/.gitkeep
+
+*.bak
+*.csg
+*.png
+*.stl
+*.3mf

@@ -1,0 +1,43 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Render STL",
+      "type": "shell",
+      "command": "pwsh",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        ".vscode/render-openscad.ps1",
+        "-InputFile",
+        "src/main.scad",
+        "-OutputFile",
+        "build/goal-counter.stl"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Render 3MF",
+      "type": "shell",
+      "command": "pwsh",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        ".vscode/render-openscad.ps1",
+        "-InputFile",
+        "src/main.scad",
+        "-OutputFile",
+        "build/goal-counter.3mf"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
