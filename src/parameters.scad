@@ -2,7 +2,7 @@ preview_mode = true;
 segment_count = preview_mode ? 48 : 120;
 
 profile_width = 25;
-profile_height = 15;
+profile_height = 17;
 fit_clearance_total = 1;
 height_clearance_total = 0;
 
